@@ -71,3 +71,4 @@ build/
 
 # Claude temporary files
 claude-tmp/
+.claude/
